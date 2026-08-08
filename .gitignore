@@ -1,0 +1,5 @@
+DataSets/*.zip
+DataSets/*.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
