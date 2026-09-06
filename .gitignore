@@ -3,3 +3,4 @@ DataSets/*.csv
 __pycache__/
 .ipynb_checkpoints/
 .env
+notebooks/cleaned_data.csv
